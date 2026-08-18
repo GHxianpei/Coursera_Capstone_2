@@ -1,0 +1,15 @@
+
+reg_valid_cnt  reg_no_diag_cnt  reg_with_diag_cnt  diag_input_cnt  diag_with_reg_cnt  diag_no_reg_cnt  diag_no_reg_person_id_cnt
+-------------  ---------------  -----------------  --------------  -----------------  ---------------  -------------------------
+use_case_name=POP Totals from Merge DOB & Gender
+
+reg_valid_cnt  reg_no_diag_cnt  reg_with_diag_cnt  diag_input_cnt  diag_with_reg_cnt  diag_no_reg_cnt  diag_no_reg_person_id_cnt  
+            4                2                  2               4                  3                1                          1
+
+                     pop_10_pre_02_sas_code  pop_10_pre_02_version_date  pop_10_pre_02_start  pop_10_pre_02_finish
+-------------------------------------------  --------------------------  -------------------  --------------------
+use_case_name=POP Totals from Merge DOB & Gender
+
+                     pop_10_pre_02_sas_code  pop_10_pre_02_version_date  pop_10_pre_02_start  pop_10_pre_02_finish  
+pop_10_preprocess_02_add_reg_info_to_dx.sas  15DEC2016                    01JAN2020:12:00:00    01JAN2020:12:00:00
+

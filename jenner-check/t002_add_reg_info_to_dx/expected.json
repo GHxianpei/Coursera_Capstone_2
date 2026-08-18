@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-18T19:00:35Z",
+  "_captured_run_id": "r_c334c118b5f74dce9ca3522cd0bf3904",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote DTA_PRE.diag_with_reg (3 rows, 12 columns).",
+    "NOTE: Wrote DTA_PRE.diag_no_reg (1 rows, 9 columns).",
+    "NOTE: Wrote temp_reg_with_diag (2 rows, 1 columns).",
+    "NOTE: Wrote DTA_PRE.pop_total_add_reg_info_to_dx (1 rows, 12 columns).",
+    "WARNING: File TEMP_REG_W_DIAG.DATA does not exist."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": ["File TEMP_REG_W_DIAG.DATA does not exist."]},
+  "_note": "exit_code 1 and the DELETE warning are faithful to the source script's own cleanup-step typo (temp_reg_w_diag vs temp_reg_with_diag at pop_10_preprocess_02_add_reg_info_to_dx.sas line 270) — not a Jenner defect. The MERGE/classification logic under test (diag_with_reg/diag_no_reg/reg_with_diag/reg_no_diag counts) runs correctly; only the trailing PROC DATASETS cleanup references a dataset name that was never created."
+}

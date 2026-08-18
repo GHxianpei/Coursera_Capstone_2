@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T19:00:35Z",
+  "_captured_run_id": "r_6b6cf812d6684a3a988d820063c067c2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote DTA_PRE.reg_valid (3 rows, 9 columns).",
+    "NOTE: Wrote DTA_PRE.reg_exception (3 rows, 9 columns).",
+    "NOTE: Wrote DTA_PRE.reg_duplicate (2 rows, 9 columns).",
+    "NOTE: Wrote DTA_PRE.pop_total_pre_process_registry (1 rows, 9 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

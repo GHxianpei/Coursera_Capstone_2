@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_preprocess_registry",
+  "source_file": "SAS code/pop_10_preprocess_01_registry.sas",
+  "source_blob_sha": "c6777e8c10a5be9c583cb7bf9473dde42aa48f25",
+  "source_commit": "9f73562eb73fd515bc370274d6b796ca481b079c",
+  "notes": "UC167817 'Pre-process Registry' from the CIHI POP 1.0 SAS Grouper: validates a population registry (BY-group duplicate check on PERSON_ID, missing-DOB / invalid-gender / date-of-death-before-DOB exception routing) and totals each outcome. DTA_IN/DTA_PRE LIBNAMEs redirected to WORK; &registry_input seeded with an 8-row synthetic registry (fabricated, no real individuals) covering every branch: 3 valid, 3 exception (one per exception type), 2 duplicate (one PERSON_ID twice). Logic body unchanged from source."
+}

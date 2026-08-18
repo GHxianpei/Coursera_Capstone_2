@@ -1,0 +1,53 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library DTA_IN assigned path=/tmp/work/r_6b6cf812d6684a3a988d820063c067c2/work/f4891f07-619b-4b8c-aa9e-47eceb7dbb9e.
+NOTE: Library DTA_PRE assigned path=/tmp/work/r_6b6cf812d6684a3a988d820063c067c2/work/f4891f07-619b-4b8c-aa9e-47eceb7dbb9e.
+NOTE: DATA dta_in.registry
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote dta_in.registry (8 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _NULL_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=DTA_IN.registry
+
+NOTE: Read 8 rows from DTA_IN.registry.
+NOTE: Wrote registry_input (8 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA DTA_PRE.reg_valid DTA_PRE.reg_exception DTA_PRE.reg_duplicate
+
+NOTE: Multi-output DATA step splits stream into: DTA_PRE.reg_valid DTA_PRE.reg_exception DTA_PRE.reg_duplicate
+
+NOTE: Read 8 rows from registry_input.
+NOTE: Wrote DTA_PRE.reg_valid (3 rows, 9 columns).
+NOTE: Wrote DTA_PRE.reg_exception (3 rows, 9 columns).
+NOTE: Wrote DTA_PRE.reg_duplicate (2 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _NULL_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DTA_PRE.pop_total_pre_process_registry
+
+
+NOTE: Wrote DTA_PRE.pop_total_pre_process_registry (1 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DTA_PRE.pop_total_pre_process_registry
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables
+NOTE: PROC PRINT data=DTA_PRE.pop_total_pre_process_registry
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables

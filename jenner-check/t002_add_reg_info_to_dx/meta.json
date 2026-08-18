@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_add_reg_info_to_dx",
+  "source_file": "SAS code/pop_10_preprocess_02_add_reg_info_to_dx.sas",
+  "source_blob_sha": "8bcff324c4acf2626777266ff2f4ce6dca725ed5",
+  "source_commit": "9f73562eb73fd515bc370274d6b796ca481b079c",
+  "notes": "Second stage of the CIHI POP 1.0 preprocessing pipeline: MERGEs a validated registry with a diagnosis file by province_code/person_id and classifies each PERSON_ID into 'on both files', 'diagnosis only', or 'registry only', then totals each outcome via the script's own NOBS macro. DTA_IN/DTA_PRE LIBNAMEs redirected to WORK; DTA_PRE.reg_valid seeded directly (4 synthetic people, matching the shape t001's output produces) and &DIAGNOSIS_INPUT seeded with 4 synthetic diagnosis rows so the bundle stands alone without re-running t001. Classification/count logic unchanged from source and verified correct (3 diag_with_reg, 1 diag_no_reg, 2 reg_with_diag, 2 reg_no_diag). Note: the run's exit_code is 1 because the source script's own PROC DATASETS cleanup step references 'temp_reg_w_diag', a typo for the dataset actually created ('temp_reg_with_diag') at line 74/104/205 of the original file -- pinned faithfully in expected.json rather than silently corrected, since it is the author's own pre-existing bug and harmless (a WARNING on an already-nonexistent dataset), not a Jenner defect."
+}

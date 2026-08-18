@@ -1,0 +1,15 @@
+
+reg_input_cnt  reg_exception_cnt  reg_duplicate_cnt  reg_valid_cnt
+-------------  -----------------  -----------------  -------------
+use_case_name=POP Totals from Pre-process Registry
+
+reg_input_cnt  reg_exception_cnt  reg_duplicate_cnt  reg_valid_cnt  
+            8                  3                  2              3
+
+           pop_10_pre_01_sas_code  pop_10_pre_01_version_date  pop_10_pre_01_start  pop_10_pre_01_finish
+---------------------------------  --------------------------  -------------------  --------------------
+use_case_name=POP Totals from Pre-process Registry
+
+           pop_10_pre_01_sas_code  pop_10_pre_01_version_date  pop_10_pre_01_start  pop_10_pre_01_finish  
+pop_10_preprocess_01_registry.sas  15DEC2016                      01JAN20:12:00:00      01JAN20:12:00:00
+

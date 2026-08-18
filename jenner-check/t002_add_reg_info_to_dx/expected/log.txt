@@ -1,0 +1,80 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library DTA_IN assigned path=/tmp/work/r_c334c118b5f74dce9ca3522cd0bf3904/work/f2167a6d-e9e0-41dd-9dc1-4e58d2e3d474.
+NOTE: Library DTA_PRE assigned path=/tmp/work/r_c334c118b5f74dce9ca3522cd0bf3904/work/f2167a6d-e9e0-41dd-9dc1-4e58d2e3d474.
+NOTE: DATA dta_pre.reg_valid
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote dta_pre.reg_valid (4 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dta_in.diagnosis
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote dta_in.diagnosis (4 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _NULL_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=DTA_PRE.reg_valid
+
+NOTE: Read 4 rows from DTA_PRE.reg_valid.
+NOTE: Wrote DTA_PRE.reg_valid (4 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=DTA_IN.diagnosis
+
+NOTE: Read 4 rows from DTA_IN.diagnosis.
+NOTE: Wrote DTA_IN.diagnosis (4 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA DTA_PRE.diag_with_reg DTA_PRE.diag_no_reg temp_reg_with_diag temp_reg_no_diag temp_diag_no_reg_person_id
+
+NOTE: Multi-output DATA step splits stream into: DTA_PRE.diag_with_reg DTA_PRE.diag_no_reg temp_reg_with_diag temp_reg_no_diag temp_diag_no_reg_person_id
+NOTE: Stream 1 processed 4 rows, max BY-group size: 2 (O(1) memory verified)
+NOTE: Stream 2 processed 4 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote DTA_PRE.diag_with_reg (3 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+
+NOTE: Wrote DTA_PRE.diag_no_reg (1 rows, 9 columns).
+
+NOTE: Wrote temp_reg_with_diag (2 rows, 1 columns).
+
+NOTE: Wrote temp_reg_no_diag (2 rows, 1 columns).
+
+NOTE: Wrote temp_diag_no_reg_person_id (1 rows, 1 columns).
+NOTE: DATA _NULL_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DTA_PRE.pop_total_add_reg_info_to_dx
+
+
+NOTE: Wrote DTA_PRE.pop_total_add_reg_info_to_dx (1 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DTA_PRE.pop_total_add_reg_info_to_dx
+
+NOTE: PROC PRINT completed: 1 observations printed, 7 variables
+NOTE: PROC PRINT data=DTA_PRE.pop_total_add_reg_info_to_dx
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting TEMP_REG_NO_DIAG (memtype=DATA).
+WARNING: File TEMP_REG_W_DIAG.DATA does not exist.
+NOTE: Deleting TEMP_DIAG_NO_REG_PERSON_ID (memtype=DATA).
+NOTE: 2 dataset(s) deleted.
